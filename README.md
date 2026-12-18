@@ -10,7 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="mailto:hoseong8115@skku.edu">Email</a> ·
   <a href="https://scholar.google.com/citations?user=Lxy_hcQAAAAJ">Google Scholar</a> ·
   <a href="https://www.linkedin.com/in/hoseongahn/">LinkedIn</a> ·
   <a href="CV.pdf">CV</a>
@@ -83,7 +82,8 @@ A Hugging Face hands-on session on text embedding, classification, and text gene
 - **[C.1]** **Hoseong Ahn**, Jeongyun Chae, Yoonji Park, Kyuhong Shim. [Whisper-CD: Accurate Long-Form Speech Recognition using Multi-Negative Contrastive Decoding](https://arxiv.org/abs/2603.06193). *INTERSPEECH 2026* (Oral).
 - **[C.2]** **Hoseong Ahn**, Junwon Moon, Hansol Park, Kihun Lee, Kyuhong Shim. [Famigo: A Privacy-Preserving Hybrid Voice Assistant for Multi-User Family Environments](https://doi.org/10.1109/iceic69189.2026.11385934). *ICEIC 2026* (Poster).
 - **[C.3]** Junwon Moon, Yejin Lee, Seungbeom Kim, **Hoseong Ahn**, Sewoong Park, Heeseung Kim, Kyuhong Shim. [DELTA-TTS: Adapting Autoregressive Model into Diffusion Language Model for Text-to-Speech](https://arxiv.org/abs/2607.04140). *NeurIPS 2026* (Poster).
-- **[C.4]** Jongwon Kim, Seyong Ahn, **Hoseong Ahn**, Ryan Donghan Kwon. TRACE: Regret-Aware Instance Selection for Embodied Instruction Following. To appear in *ICEIC 2027*. All authors contributed equally.
+- **[C.4]** Junwon Moon, Seungbeom Kim, **Hoseong Ahn**, Kyuhong Shim. [Beyond Speaker Verification: Speaker Embeddings for Perceptual Similarity](https://openreview.net/forum?id=yAeuz6RyBD). Accepted to *ICLR 2027*.
+- **[C.5]** Jongwon Kim, Seyong Ahn, **Hoseong Ahn**, Ryan Donghan Kwon. TRACE: Regret-Aware Instance Selection for Embodied Instruction Following. To appear in *ICEIC 2027*. All authors contributed equally.
 - **[W.1]** Hansol Park, **Hoseong Ahn**, Junwon Moon, Yejin Lee, Kyuhong Shim. [Evaluating and Mitigating Hallucinations in Audio-Visual Multimodal LLMs with Spoken Queries](https://openreview.net/forum?id=F5tFiEeMXd). *NeurIPS 2026 Workshop on Grounded and Faithful Vision-Language Models for Real-World Deployment (VLM4RWD)* (Poster).
 - **[W.2]** Hansol Park, Minkyung Song, Zinu Kim, Yu J Lee, **Hoseong Ahn**, Hyunjin Choi, Kyuhong Shim. [Tap2Listen: Instant Target Switching for Streaming Audio-Visual Speaker Extraction](https://openreview.net/forum?id=RmadaYLE5i). *NeurIPS 2026 Workshop on On-Device Intelligence: Foundation Models under Real-World Constraints (ODI)* (Poster).
 - **[S.1]** Junwon Moon, Seungbeom Kim, Hansol Park, Hyunjin Choi, **Hoseong Ahn**, Heeseung Kim, Kyuhong Shim. [Mask2Flow-TSE: Two-Stage Target Speaker Extraction with Masking and Flow Matching](https://arxiv.org/abs/2603.12837). Preprint, arXiv:2603.12837.
