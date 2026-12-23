@@ -91,6 +91,7 @@ A Hugging Face hands-on session on text embedding, classification, and text gene
 
 ## Honors and Memberships
 
+- Selected Work, [2nd Jamsil Media Art Competition](https://www.sisul.or.kr/gha/bbs/view.do?key=2308040040&pstSn=2612090002) (Re:Imagine Jamsil), Seoul Facilities Corporation · generative-AI video "JAMSIL: INTERWOVEN" · Dec 2026
 - 3rd Place (Silver Prize), UNIDTHON Datathon · Nov 2026
 - 2nd Place (Top Excellence Award), Tell the Vision 2026, GDG on Campus Joint Hackathon · Nov 2026
 - 4th Place (Finals), LG Aimers 9th Datathon, LG AI Research · 2026
