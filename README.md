@@ -87,7 +87,7 @@ A Hugging Face hands-on session on text embedding, classification, and text gene
 - **[W.1]** Hansol Park, **Hoseong Ahn**, Junwon Moon, Yejin Lee, Kyuhong Shim. [Evaluating and Mitigating Hallucinations in Audio-Visual Multimodal LLMs with Spoken Queries](https://openreview.net/forum?id=F5tFiEeMXd). *NeurIPS 2026 Workshop on Grounded and Faithful Vision-Language Models for Real-World Deployment (VLM4RWD)* (Poster).
 - **[W.2]** Hansol Park, Minkyung Song, Zinu Kim, Yu J Lee, **Hoseong Ahn**, Hyunjin Choi, Kyuhong Shim. [Tap2Listen: Instant Target Switching for Streaming Audio-Visual Speaker Extraction](https://openreview.net/forum?id=RmadaYLE5i). *NeurIPS 2026 Workshop on On-Device Intelligence: Foundation Models under Real-World Constraints (ODI)* (Poster).
 - **[S.1]** Junwon Moon, Seungbeom Kim, Hansol Park, Hyunjin Choi, **Hoseong Ahn**, Heeseung Kim, Kyuhong Shim. [Mask2Flow-TSE: Two-Stage Target Speaker Extraction with Masking and Flow Matching](https://arxiv.org/abs/2603.12837). Preprint, arXiv:2603.12837.
-- **[T.1]** **Hoseong Ahn**, Junwon Moon, Seungbeom Kim, Kyuhong Shim. [HourGlass: Unifying TTS and ASR in a Diffusion Language Model](https://hourglass-demo.pages.dev). SLPR Lab Technical Report, in preparation.
+- **[T.1]** **Hoseong Ahn**, Junwon Moon, Seungbeom Kim, Kyuhong Shim. [HourGlass: Unifying TTS and ASR in Diffusion Language Model](https://hourglass-demo.pages.dev). SLPR Lab Technical Report, in preparation.
 
 ## Honors and Memberships
 
