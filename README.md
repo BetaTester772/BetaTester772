@@ -29,7 +29,7 @@ I am an undergraduate research intern at the Speech, Language, Perception, and R
 An 8B diffusion language model that performs zero-shot TTS and ASR with one checkpoint. I ran data curation, large-scale training, GRPO post-training, and evaluation against 15 open TTS models in one pipeline. Lowest WER among the open TTS baselines on four benchmarks.<br />
 `PyTorch` `Hugging Face Transformers` `CUDA` `multi-GPU training` `GRPO`
 
-**Whisper-CD** · long-form speech recognition · [Paper](https://arxiv.org/abs/2603.06193)<br />
+**Whisper-CD** · long-form speech recognition · [Paper](https://arxiv.org/abs/2603.06193) · [Code](https://github.com/slpr-lab/Whisper-CD)<br />
 A training-free contrastive decoding method that suppresses hallucinations in long-form ASR. Reduces WER by up to 24.3 pp on CORAAL, with about 48% faster token generation than beam search. First author, INTERSPEECH 2026 (Oral).<br />
 `Whisper` `ASR` `contrastive decoding`
 
